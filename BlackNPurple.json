@@ -1,6 +1,6 @@
 {
   "name": "BlackNPurple",
-  "description": "Discord default background with Purple Accent (#4801A9), based on BlackNPink by katzteam",
+  "description": "True black (#000000) background with Purple Accent (#4801A9), based on BlackNPink by katzteam",
   "authors": [
     {
       "name": "katzteam",
@@ -8,6 +8,79 @@
     }
   ],
   "semanticColors": {
+    "BACKGROUND_PRIMARY": [
+      "#000000"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#000000"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#000000"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#000000"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#0A0A0A"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#0A0A0A"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#000000"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#000000"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#000000"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#000000"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#000000"
+    ],
+    "BG_MOD_FAINT": [
+      "#0A0A0A"
+    ],
+    "BG_MOD_SUBTLE": [
+      "#0E0E0E"
+    ],
+    "CHAT_BACKGROUND": [
+      "#000000"
+    ],
+    "HOME_BACKGROUND": [
+      "#000000"
+    ],
+    "MODAL_BACKGROUND": [
+      "#000000"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#0A0A0A"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#0A0A0A"
+    ],
+    "EMBED_BACKGROUND": [
+      "#0A0A0A"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#0A0A0A"
+    ],
+    "CHAT_INPUT_CONTAINER_BACKGROUND": [
+      "#0A0A0A"
+    ],
+    "REDESIGN_ACTIVITY_CARD_BACKGROUND": [
+      "#0A0A0A"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_BACKGROUND": [
+      "#0A0A0A"
+    ],
+    "REDESIGN_CHAT_INPUT_BACKGROUND": [
+      "#0A0A0A"
+    ],
+
     "INTERACTIVE_NORMAL": [
       "#7B2FE8"
     ],
@@ -146,6 +219,28 @@
   },
 
   "rawColors": {
+    "PRIMARY_600": "#000000",
+    "PRIMARY_630": "#000000",
+    "PRIMARY_660": "#000000",
+    "PRIMARY_700": "#000000",
+    "PRIMARY_730": "#000000",
+    "PRIMARY_760": "#000000",
+    "PRIMARY_800": "#000000",
+    "PRIMARY_830": "#000000",
+    "PRIMARY_860": "#000000",
+    "PRIMARY_900": "#000000",
+
+    "PLUM_15": "#0A0A0A",
+    "PLUM_16": "#0A0A0A",
+    "PLUM_17": "#000000",
+    "PLUM_18": "#000000",
+    "PLUM_19": "#000000",
+    "PLUM_20": "#000000",
+    "PLUM_21": "#000000",
+    "PLUM_22": "#000000",
+    "PLUM_23": "#000000",
+    "PLUM_24": "#000000",
+
     "BRAND": "#4801A9",
 
     "BRAND_260": "#A875F5",
